@@ -1,0 +1,4 @@
+# Old homepage anchors are forwarded in the browser by js/site.js (data-legacy on <html>).
+# Trailing-slash and .html variants of the new pages:
+/index.html / 301
+/*.html /:splat 301

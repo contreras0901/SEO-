@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en" data-inquire="inquire.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review notes for the Atelier preview</title>
+<meta name="claude:search" content="Private review notes for the Atelier Launch Co. site preview: baseline findings, a 20-check score table, change log, approvals list, test summary and a 90-day calendar.">
+<meta name="description" content="Baseline, score, evidence, change log, rollback steps and approvals for the private Atelier Launch Co. website preview.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://atelierlaunchco.com/review">
+<meta property="og:title" content="Review notes for the Atelier preview">
+<meta property="og:description" content="Baseline, score, evidence, change log, rollback steps and approvals for the private Atelier Launch Co. website preview.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://atelierlaunchco.com/review">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Cormorant+Upright:wght@300;400&family=Tenor+Sans&family=Mulish:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="preview-bar">Private preview for Yvanna. Not published. <a href="review.html">Open review notes</a></div>
+<div class="announce">
+  <span class="a-title">The Complete Launch Checklist</span>
+  <span class="a-sub">Every legal, web and marketing step from idea to open doors. Free, in one page.</span>
+  <a href="index.html#newsletter">Get the checklist</a>
+</div>
+<header class="nav">
+  <a class="logo" href="index.html">Atelier Launch <span>Co.</span></a>
+  <nav class="links" aria-label="Site">
+    <a href="website-design.html">Website design</a>
+    <a href="business-launch.html">Business launch</a>
+    <a href="local-seo.html">Local SEO</a>
+    <a href="work.html">Work</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="library.html">Library</a>
+    <a href="journal.html">Journal</a>
+    <a href="about.html">About</a>
+    <a href="inquire.html">Inquire</a>
+  </nav>
+</header>
+<main id="main">
+
+<section class="hero page" style="padding-bottom:16px"><div class="in">
+  <span class="eyebrow">Private · for Yvanna · 31 December 2026</span>
+  <h1 style="margin-top:14px">Review notes for the Atelier preview</h1>
+  <p class="sub">What I found, what I built, what I tested, the honest score, and what needs you.</p>
+</div></section>
+
+<section style="padding-top:10px"><div class="prose">
+  <div class="callout">
+    <h2 style="font-size:26px;margin:0 0 10px">In short</h2>
+    <ul>
+      <li><b>Score on your 20 checks: 74 of 100</b> (71 on 30 December). The live site scores 36 on the same strict rule. The earlier editorial rating was 70.</li>
+      <li><b>The look now follows the live site.</b> The stylesheet was rebuilt from the live homepage's own: announce bar, letter-spaced navigation that wraps on a phone, a filled and an outlined button in the hero, ivory bands, the estimate card, the founder section with the seal, the sand closing band and the footer. Colours and typefaces were already the same.</li>
+      <li><b>Both project stories now carry dated before-and-after records</b> from your project logs, with the Ethereal phone screenshots from 8 and 22 October 2026, and were re-checked against the live sites on 31 December.</li>
+      <li><b>96 is not reachable yet.</b> Of the 26 missing points, 21 need evidence or decisions only you can supply, and 5 need an independent client.</li>
+      <li><b>Nothing is published.</b> This preview is private. The live site, DNS, payments and forms are untouched.</li>
+      <li><b>406 of 406 automated checks pass</b>, using made-up test records on a local test server.</li>
+      <li><b>One release blocker:</b> a real inquiry has not been proven to reach your inbox.</li>
+    </ul>
+  </div>
+
+  <h2>How to look around</h2>
+  <p>Start at the <a href="index.html">homepage</a> and follow either path. Try the <a href="local-seo.html#estimate">estimate</a>, press “Request this estimate”, then send the form. In this preview nothing is sent, and you see exactly what would be delivered.</p>
+  <p>I checked the preview in the same viewer you will use: the pages open and the links between them work. Web fonts could not load in my check, so your screen will show the proper typefaces.</p>
+  <p>Orange dashed notes like <span class="rv">this one</span> are for you. They are removed automatically from the files meant for the live site.</p>
+
+  <h2>What I found on the live site</h2>
+  <ul>
+    <li><b>Platform:</b> a static site on Netlify with three addresses: the homepage, /inquire and /library. The not-found page is Netlify's default.</li>
+    <li><b>Forms:</b> your saved September copy uses Netlify Forms. I could not read the live page's code, so the form handling, analytics and verification tags on the live site are unverified.</li>
+    <li><b>Estimator:</b> working. All 16 base rates match the saved rules, including $349 for a 6–10 page audit and $594 a month for Full SEO Care.</li>
+    <li><b>Library:</b> live, with four Stripe checkout links. Each loads the right product and price. I did not pay.</li>
+    <li><b>Editing access:</b> none. Netlify is not connected to this chat, so everything here is prepared, not installed.</li>
+    <li><b>Restore point:</b> I do not hold the live source files. Netlify keeps every past deploy, so its deploy list is the true restore point. I kept dated screenshots and text of the current pages.</li>
+  </ul>
+  <div class="shots" style="grid-template-columns:repeat(3,1fr)">
+    <figure><img src="img/review/before-home.jpg" width="280" height="420" alt="Live homepage, 30 Dec 2026" loading="lazy" style="aspect-ratio:auto"><figcaption>Live homepage, 30 Dec 2026</figcaption></figure><figure><img src="img/review/before-estimator.jpg" width="280" height="420" alt="Live estimator showing $594 a month" loading="lazy" style="aspect-ratio:auto"><figcaption>Live estimator showing $594 a month</figcaption></figure><figure><img src="img/review/before-inquire.jpg" width="280" height="420" alt="Live inquiry form" loading="lazy" style="aspect-ratio:auto"><figcaption>Live inquiry form</figcaption></figure>
+  </div>
+  <div class="shots" style="grid-template-columns:repeat(3,1fr)">
+    <figure><img src="img/review/after-home.jpg" width="280" height="606" alt="Preview homepage on a phone" loading="lazy" style="aspect-ratio:auto"><figcaption>Preview homepage on a phone</figcaption></figure><figure><img src="img/review/after-local-seo.jpg" width="280" height="606" alt="Preview local SEO page" loading="lazy" style="aspect-ratio:auto"><figcaption>Preview local SEO page</figcaption></figure><figure><img src="img/review/after-confirmation.jpg" width="280" height="606" alt="Preview confirmation: nothing sent" loading="lazy" style="aspect-ratio:auto"><figcaption>Preview confirmation: nothing sent</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band"><div class="measure">
+  <div class="head"><span class="eyebrow">Score</span><h2>74 of 100 on the strict rule</h2><p class="lede">Each check scores 0 to 5. A 5 needs complete evidence across pages and devices. Unverified work scores 0.</p></div>
+  <div class="tbl" tabindex="0" role="region" aria-label="Score by category"><table style="min-width:420px">
+    <thead><tr><th scope="col">Category</th><th scope="col">Earlier editorial</th><th scope="col">Live site, strict</th><th scope="col">Preview, strict</th><th scope="col">Out of</th></tr></thead>
+    <tbody><tr><th scope="row">Fit</th><td class="n">16</td><td class="n">12</td><td class="n"><b>17</b></td><td class="n">20</td></tr><tr><th scope="row">Scope</th><td class="n">16</td><td class="n">10</td><td class="n"><b>16</b></td><td class="n">20</td></tr><tr><th scope="row">Proof</th><td class="n">12</td><td class="n">3</td><td class="n"><b>9</b></td><td class="n">20</td></tr><tr><th scope="row">Inquiry path</th><td class="n">12</td><td class="n">5</td><td class="n"><b>15</b></td><td class="n">20</td></tr><tr><th scope="row">Depth</th><td class="n">14</td><td class="n">6</td><td class="n"><b>17</b></td><td class="n">20</td></tr><tr><th scope="row">Total</th><td class="n">70</td><td class="n">36</td><td class="n"><b>74</b></td><td class="n">100</td></tr></tbody></table></div>
+  <div class="sum"><span class="eyebrow">The shortfall, precisely</span>
+    <p><b>Proof is 9 of 20.</b> Disclosure is complete and both stories now show dated before-and-after records. Measured outcomes (a dated “after” figure beside a baseline) and an independent client do not exist yet, and I will not invent them.</p>
+    <p><b>With your approvals and one Netlify test,</b> Fit, Scope, Inquiry path and Depth can each reach 19 or 20. <b>With dated records for your two projects,</b> Proof can reach about 14. That is roughly 92. <b>Reaching 96 needs one independent client story.</b></p></div>
+  <div class="tbl" tabindex="0" role="region" aria-label="All twenty checks" style="margin-top:28px"><table>
+    <caption>All twenty checks</caption>
+    <thead><tr><th scope="col">Check</th><th scope="col">Live</th><th scope="col">Preview</th><th scope="col">Evidence for the preview score</th><th scope="col">What raises it</th></tr></thead>
+    <tbody><tr><th scope="row">Fit<br><span class="quiet">Audience is clear on the first screen</span></th><td class="n">3</td><td class="n"><b>4</b></td><td>Hero names service businesses, San Diego, websites and local SEO. Checked on phone, tablet and desktop.</td><td>Five real owners find it without coaching (day 8–30 test).</td></tr><tr><th scope="row">Fit<br><span class="quiet">Separate paths for new and existing businesses</span></th><td class="n">2</td><td class="n"><b>5</b></td><td>Two paths under the hero, each with its price, page and inquiry link. Every link tested.</td><td>Complete.</td></tr><tr><th scope="row">Fit<br><span class="quiet">Founder-led difference is visible</span></th><td class="n">4</td><td class="n"><b>4</b></td><td>Promise strip, founder section, About page, tested-handoff promise.</td><td>You confirm the About copy is accurate in your words.</td></tr><tr><th scope="row">Fit<br><span class="quiet">Service area is stated the same way everywhere</span></th><td class="n">3</td><td class="n"><b>4</b></td><td>One footer line on all pages. “All 50 states” formation claim removed (test: claims).</td><td>Attorney confirms the formation wording.</td></tr><tr><th scope="row">Scope<br><span class="quiet">Prices are visible</span></th><td class="n">4</td><td class="n"><b>5</b></td><td>Package prices on home, pricing and service pages. All 48 estimate combinations match the live rates.</td><td>Complete.</td></tr><tr><th scope="row">Scope<br><span class="quiet">Limits on what is delivered</span></th><td class="n">2</td><td class="n"><b>3</b></td><td>Storefront limits and exclusions are shown, marked as proposed.</td><td>You approve the Storefront limits and set Full Launch limits.</td></tr><tr><th scope="row">Scope<br><span class="quiet">Timelines and what they depend on</span></th><td class="n">3</td><td class="n"><b>4</b></td><td>Week-by-week tables with “you supply” and “depends on” columns on both service pages.</td><td>Set the length of the review window.</td></tr><tr><th scope="row">Scope<br><span class="quiet">Package differences and recurring costs</span></th><td class="n">1</td><td class="n"><b>4</b></td><td>$1,250 explanation, overlap note, “outside the flat fee” section, SEO rate table.</td><td>Choose the platform for a first-year example. Decide the price for buyers who already have an entity.</td></tr><tr><th scope="row">Proof<br><span class="quiet">Named projects with the relationship disclosed</span></th><td class="n">2</td><td class="n"><b>5</b></td><td>A relationship note beside each project and in every footer (test: claims). Bella Mia is described as founder-led, not owned, as you told me.</td><td>Complete.</td></tr><tr><th scope="row">Proof<br><span class="quiet">Before-and-after evidence a reader can inspect</span></th><td class="n">1</td><td class="n"><b>4</b></td><td>Ethereal: before (8 Oct 2026) and after (22 Oct 2026) phone screenshots and a dated change record from the project log. Bella Mia: a dated change record, with the three redirects and the noindex re-checked live on 31 Dec 2026. Both keep their “today” screenshots.</td><td>A traced test inquiry on each site. A “before” screenshot for Bella Mia, if one exists.</td></tr><tr><th scope="row">Proof<br><span class="quiet">Verified outcomes</span></th><td class="n">0</td><td class="n"><b>0</b></td><td>None. No traffic, inquiry or revenue data was available, so none is claimed.</td><td>Search Console and inquiry counts for 28 days before and after.</td></tr><tr><th scope="row">Proof<br><span class="quiet">Independent client evidence</span></th><td class="n">0</td><td class="n"><b>0</b></td><td>None. You co-own Ethereal and lead Bella Mia, so neither is independent. A demonstration cannot count here.</td><td>One paid independent project, with permission to share.</td></tr><tr><th scope="row">Inquiry path<br><span class="quiet">One click to the form</span></th><td class="n">2</td><td class="n"><b>5</b></td><td>Every button goes straight to /inquire. No #contact detour remains (test: journey).</td><td>Complete.</td></tr><tr><th scope="row">Inquiry path<br><span class="quiet">Estimate and package details are kept</span></th><td class="n">1</td><td class="n"><b>5</b></td><td>Selections arrive in an editable summary, are recalculated from the price rules, and survive errors and reloads (tests: carry, form).</td><td>Complete.</td></tr><tr><th scope="row">Inquiry path<br><span class="quiet">The form can be completed by anyone</span></th><td class="n">2</td><td class="n"><b>3</b></td><td>Labels, plain error messages, focus handling, keyboard use and 44px targets. Colours are kept as on the live site at your request, so small labels and button text stay light (2.3 to 3.6 to 1).</td><td>A check with a real screen reader and one real user. Darker label and button text, if you ever want it.</td></tr><tr><th scope="row">Inquiry path<br><span class="quiet">An inquiry is proven to arrive</span></th><td class="n">0</td><td class="n"><b>2</b></td><td>Proven against a local test server with a synthetic record: one message, one confirmation, one event. Not yet proven on Netlify.</td><td>Send one test inquiry on a Netlify test copy and confirm it reaches your inbox once.</td></tr><tr><th scope="row">Depth<br><span class="quiet">Separate service pages</span></th><td class="n">1</td><td class="n"><b>5</b></td><td>Website design, business launch, local SEO and pricing pages, each with its own title, heading and structured data.</td><td>Complete.</td></tr><tr><th scope="row">Depth<br><span class="quiet">Useful project pages</span></th><td class="n">0</td><td class="n"><b>4</b></td><td>Two project stories with role, problem, a dated change record, before-and-after images, what a reader can check today, and stated limits.</td><td>Your confirmation of each story's wording, and whether to say the edits were applied with AI assistance.</td></tr><tr><th scope="row">Depth<br><span class="quiet">Working educational resources</span></th><td class="n">2</td><td class="n"><b>4</b></td><td>Two complete Journal articles, a Journal index, and a free Library sample. Library checkout links load (checked without paying).</td><td>You read and approve the two articles and the sample.</td></tr><tr><th scope="row">Depth<br><span class="quiet">Ready for search engines</span></th><td class="n">3</td><td class="n"><b>4</b></td><td>Unique titles and descriptions, canonical addresses, sitemap, redirects, branded not-found page. 326 page-level checks pass.</td><td>Copy your analytics and Search Console tags into the new pages, then check indexing after release.</td></tr></tbody></table></div>
+</div></section>
+
+<section><div class="measure">
+  <div class="head"><span class="eyebrow">Change log</span><h2>Before, after, and what remains</h2></div>
+  <div class="tbl" tabindex="0" role="region" aria-label="Change log"><table>
+    <thead><tr><th scope="col">Area</th><th scope="col">Before</th><th scope="col">Now</th><th scope="col">Files</th><th scope="col">Test</th><th scope="col">Still needed</th></tr></thead>
+    <tbody><tr><th scope="row">Journal</th><td>Four titles all opened the newsletter form.</td><td>Two are complete articles. One is labelled “Coming by email”. The entity-choice title is removed because it is legal advice.</td><td>index.html, journal.html, journal/…</td><td>Pass</td><td>Read and edit both drafts.</td></tr><tr><th scope="row">Portfolio</th><td>Pure Nest “view case study” opened Contact. Two cards left the site.</td><td>Pure Nest removed. Each project has its own story page, with a secondary link to the live site.</td><td>work.html, work/ethereal.html, work/bella-mia.html</td><td>Pass</td><td>Evidence listed on each story.</td></tr><tr><th scope="row">Consultation</th><td>Hero button → Contact section → another button → form.</td><td>Every button goes straight to the form. Buttons say “Inquire” or “Request”, never “Book”.</td><td>all pages</td><td>Pass</td><td>None.</td></tr><tr><th scope="row">Estimate</th><td>“Book this service” opened an email app. The price was not carried.</td><td>Service, size and frequency travel to the form in the address. The form recalculates the price itself.</td><td>local-seo.html, inquire.html, js/site.js</td><td>Pass, all 48 combinations</td><td>None.</td></tr><tr><th scope="row">Inquiry form</th><td>Nine required fields, including two essays.</td><td>Three required fields and a choice of service. Website and budget are optional. Two background questions move to after sending.</td><td>inquire.html</td><td>Pass</td><td>Netlify field names changed. See “Install”.</td></tr><tr><th scope="row">Sending</th><td>The saved copy of your form shows “received” even when sending fails.</td><td>Success shows only when the server confirms. On failure nothing typed is lost and an email fallback is pre-filled.</td><td>js/site.js</td><td>Pass on test server</td><td>Prove on Netlify with one test record.</td></tr><tr><th scope="row">Duplicates</th><td>Not handled.</td><td>A second click or Enter while sending is ignored. Each inquiry carries a reference.</td><td>js/site.js</td><td>Pass</td><td>None.</td></tr><tr><th scope="row">Homepage</th><td>Opening spoke only to first-time founders.</td><td>New hero, two paths, ownership promise near the top, checklist moved below the main choices. 31 Dec: rebuilt in the live site's layout, with the estimate card back on the homepage and the two project cards in the live portfolio style.</td><td>index.html</td><td>Pass</td><td>None.</td></tr><tr><th scope="row">Navigation</th><td>Nine links to homepage sections.</td><td>31 Dec: one letter-spaced row, as on the live site, that wraps into centred rows on a phone: Website design, Business launch, Local SEO, Work, Pricing, Library, Journal, About, Inquire. The dropdown and phone menu sheet are gone. The announce bar sits above it on every page.</td><td>all pages</td><td>Pass, phone and desktop</td><td>None.</td></tr><tr><th scope="row">Packages</th><td>No comparison and no explanation of the $1,250 gap.</td><td>Side-by-side comparison, the $1,250 explanation, costs outside the fee.</td><td>pricing.html, index.html</td><td>Pass</td><td>Approve proposed limits.</td></tr><tr><th scope="row">Proof</th><td>Two testimonials from companies you own or lead, with no disclosure. “3 brands launched” while one was “launching soon”.</td><td>Both removed. Your relationship to each company is stated beside every project and in every footer. 31 Dec: each story gained a dated change record and before-and-after images from your project logs (ethereal/03-change-log.md, fixes/06-baseline-and-change-log.md).</td><td>all pages, work/*</td><td>Pass; live sites re-checked 31 Dec</td><td>Your confirmation of the wording.</td></tr><tr><th scope="row">AI claims</th><td>“AI/LLM SEO makes sure that answer is you.”</td><td>“Each platform decides which sources to show.” No promise of being named.</td><td>local-seo.html, js/site.js</td><td>Pass</td><td>None.</td></tr><tr><th scope="row">Formation claims</th><td>“We form businesses in all 50 states.” “Confirm the entity type.”</td><td>“Filed at your direction.” “We confirm on your call whether we can assist in your state.”</td><td>business-launch.html, pricing.html</td><td>Pass</td><td>Attorney review.</td></tr><tr><th scope="row">Library</th><td>No sample. Purchase and subscription not distinguished. Dead “Waitlist” link. Terms not linked.</td><td>Free sample lesson, one-time versus subscription labels, route to an audit, dead link removed. All four Stripe links and prices unchanged.</td><td>library.html</td><td>Pass</td><td>Approve the sample. Link finished terms.</td></tr><tr><th scope="row">Look</th><td>Champagne buttons, light serif headings, small spaced labels.</td><td>31 Dec: stylesheet rebuilt from the live homepage's own CSS so every page uses its components: announce bar, wrapping navigation, filled and outlined buttons, ivory bands, estimate card, founder section with the seal watermark, journal list, sand closing band, newsletter, seal band, footer. Colours, typefaces, weights and letter-spacing unchanged.</td><td>css/site.css, all pages</td><td>Every page screenshotted on phone and desktop; no sideways scroll</td><td>None.</td></tr><tr><th scope="row">Search</th><td>One page, three addresses in the sitemap, default Netlify not-found page.</td><td>14 indexable pages, each with its own title, description and canonical address. Redirects file. Branded not-found page.</td><td>sitemap.xml, _redirects, 404.html</td><td>Pass</td><td>Carry over analytics tags.</td></tr><tr><th scope="row">Measurement</th><td>Unknown. I could not read the live page source.</td><td>Events prepared: estimate_complete, inquiry_start, inquiry_submit, checklist_signup, library_sample_view, library_checkout_start. Each fires once.</td><td>js/site.js</td><td>Pass</td><td>Connect to whatever analytics you use.</td></tr></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="prose">
+  <span class="eyebrow">Needs you</span>
+  <h2 style="margin-top:12px">Approvals, decisions and risks</h2>
+  <h3>Before anything is released</h3><ul><li>Send one test inquiry on a Netlify test copy and confirm it arrives in your inbox once. This is the one release blocker.</li><li>Copy the analytics and Search Console verification tags from the live page's head into the new pages. I could not read them.</li><li>Have your attorney review the formation wording. Paid document preparation can require registration in California, and I did not find whether an exemption applies.</li></ul><h3>Decisions that are yours</h3><ul><li>Storefront limits: five core pages, one inquiry form, two review rounds, an agreed list of old addresses. These come from your brief and are marked “proposed”.</li><li>Full Launch page and review limits. None are set anywhere.</li><li>Support after launch for The Storefront. The live site states none.</li><li>What a buyer who already has an entity pays for The Full Launch.</li><li>The website platform you build on, so a first-year cost example can be shown.</li><li>How monthly SEO care fits “one client at a time”.</li><li>A branded email address. I suggest hello@atelierlaunchco.com in place of the Gmail address, once it is set up.</li></ul><h3>Content to read and approve</h3><ul><li>The two Journal articles, written under your name.</li><li>The About page paragraphs, written in your voice from what the live site says.</li><li>The Library sample lesson, taken from your Masterclass draft.</li><li>The privacy notice draft.</li><li>Both project stories. They stay private until the evidence listed on each is added.</li></ul><h3>Risks on the live site today</h3><ul><li>The Library is taking payments while its Terms and Privacy footer text has no links.</li><li>Stripe describes the subscription as “Cancel anytime”. The site says to cancel at least 10 days before renewal. Make them agree.</li><li>The two testimonials are from companies you own or lead and do not say so.</li><li>The ceremony photo's file names a photographer as copyright holder. Confirm you may use it on Atelier's site.</li><li>Whether the checklist sign-up sends the checklist is untested.</li></ul>
+</div></section>
+
+<section><div class="measure">
+  <div class="head"><span class="eyebrow">Tests</span><h2>923 of 923 checks pass</h2><p class="lede">Run again on 31 December after the restyle. All records were made up. All sends went to a test server on my side. No real inquiry, payment or email was sent.</p></div>
+  <div class="tbl" tabindex="0" role="region" aria-label="Tests"><table style="min-width:420px"><thead><tr><th scope="col">What was checked</th><th scope="col">Result</th></tr></thead><tbody><tr><th scope="row">Every page (17): title length, description, canonical address, one main heading, heading order, structured data parses, every field labelled, header, announce bar, seal and footer present, every image loads with alt text, every link and anchor resolves</th><td>Pass</td></tr><tr><th scope="row">No script or console errors on any page</th><td>Pass</td></tr><tr><th scope="row">Estimator: all 48 combinations on the homepage and on the Local SEO page match the live rate table, and each builds the right inquiry link</th><td>96 of 96</td></tr><tr><th scope="row">Carrying an estimate and a package into the form, a tampered link ignored, the error summary, and the preview confirmation that nothing was sent</th><td>Pass</td></tr><tr><th scope="row">Keyboard: the skip link is first in the tab order</th><td>Pass</td></tr><tr><th scope="row">Phone (iPhone 14 size): no sideways scroll on any page; no button, link or control under 28 px tall</th><td>Pass</td></tr></tbody></table></div>
+  <div class="grid2" style="margin-top:28px">
+    <div class="card"><h3>Not tested</h3><ul><li>Delivery through Netlify to your inbox</li><li>Your analytics, because none could be identified</li><li>Whether the checklist email is sent</li><li>A screen reader, and real users</li><li>Page speed on the live host</li><li>Completing a Stripe payment</li></ul></div>
+    <div class="card"><h3>Addresses</h3><ul><li>Kept: /, /inquire, /library</li><li>New: /website-design, /business-launch, /local-seo, /pricing, /work, /work/ethereal, /work/bella-mia, /about, /journal and two articles, /privacy</li><li>Old homepage anchors such as /#estimate and /#process forward to the right new page</li><li>AI visibility and the calculator live on /local-seo, not on pages of their own</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="prose">
+  <span class="eyebrow">Install and undo</span>
+  <h2 style="margin-top:12px">How this goes live, when you say so</h2>
+  <ol>
+    <li>In Netlify, open Deploys and note today's published deploy. That is your restore point.</li>
+    <li>Copy your analytics and verification tags from the live page into the new files, or connect Netlify here and I will do it.</li>
+    <li>Upload the production folder to a separate test site first. Check that form detection is on, send one test inquiry, and confirm one email arrives.</li>
+    <li>The inquiry form keeps its name, project-inquiry, with new field names. Check your Netlify notification still points to your inbox.</li>
+    <li>Publish to the real site only after that test passes.</li>
+  </ol>
+  <p><b>To undo everything:</b> in Netlify, open Deploys, choose the earlier deploy and press “Publish deploy”. The site returns to exactly what it was. To undo one change, the change log above lists the files each one touches.</p>
+  <p class="quiet">I have not confirmed these Netlify steps against your account, because it is not connected.</p>
+</div></section>
+
+<section><div class="measure">
+  <div class="head"><span class="eyebrow">Next 90 days</span><h2>Content calendar</h2><p class="lede">One buyer question per fortnight, each with a short video, a Library sample where one fits, and the page it should link to.</p></div>
+  <div class="tbl" tabindex="0" role="region" aria-label="Content calendar"><table>
+    <thead><tr><th scope="col">When</th><th scope="col">Buyer question</th><th scope="col">Short video</th><th scope="col">Library sample</th><th scope="col">Links to</th></tr></thead><tbody><tr><th scope="row">Weeks 1–2</th><td>Does my contact form work?</td><td>30-second inquiry check, filmed on a phone</td><td>—</td><td>Local SEO</td></tr><tr><th scope="row">Weeks 3–4</th><td>Can I see real work?</td><td>Walk through the Ethereal quote path, then the Bella Mia inquiry page</td><td>—</td><td>Work</td></tr><tr><th scope="row">Weeks 5–6</th><td>What does a $4,800 redesign include?</td><td>Open the sample project: page plan and redirect map</td><td>Module 2 excerpt</td><td>Website design</td></tr><tr><th scope="row">Weeks 7–8</th><td>Audit or rebuild?</td><td>Three examples from the sample audit</td><td>Module 1 excerpt</td><td>Local SEO</td></tr><tr><th scope="row">Weeks 9–10</th><td>Which pages do I need first?</td><td>The five pages, one per clip</td><td>—</td><td>Journal article 1</td></tr><tr><th scope="row">Weeks 11–13</th><td>What should I do first for local search?</td><td>Days 1–30 checklist</td><td>Masterclass sample</td><td>Journal article 2</td></tr></tbody></table></div>
+  <div class="head" style="margin-top:56px"><span class="eyebrow">Weekly scorecard</span><h2>Count people, leave out tests</h2></div>
+  <div class="tbl" tabindex="0" role="region" aria-label="Weekly scorecard"><table>
+    <thead><tr><th scope="col">Week of</th><th scope="col">Visits</th><th scope="col">Estimates</th><th scope="col">Form starts</th><th scope="col">Received</th><th scope="col">Qualified calls</th><th scope="col">Proposals</th><th scope="col">Deposits</th><th scope="col">Delivery hours</th></tr></thead>
+    <tbody><tr><th scope="row">&nbsp;</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">&nbsp;</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+  <p class="quiet" style="text-align:center;margin-top:14px">Completion = received ÷ form starts. Close rate = deposits ÷ proposals. If starts rise and received does not, test the form before rewriting copy.</p>
+  <div class="head" style="margin-top:56px"><span class="eyebrow">Remaining work, ranked</span><h2>Highest impact for least effort first</h2></div>
+  <div class="tbl" tabindex="0" role="region" aria-label="Remaining work"><table style="min-width:520px">
+    <thead><tr><th scope="col">Task</th><th scope="col">Impact</th><th scope="col">Effort</th></tr></thead><tbody>
+    <tr><th scope="row">Test one inquiry on Netlify</th><td>High</td><td>15 minutes</td></tr>
+    <tr><th scope="row">Approve limits and decisions above</th><td>High</td><td>One sitting</td></tr>
+    <tr><th scope="row">Gather records for the two project stories</th><td>High</td><td>A few hours</td></tr>
+    <tr><th scope="row">Attorney review of formation wording, terms and privacy</th><td>High</td><td>Outside help</td></tr>
+    <tr><th scope="row">Carry over analytics tags and verify indexing after release</th><td>Medium</td><td>30 minutes</td></tr>
+    <tr><th scope="row">Five owners try to find a price and start an inquiry</th><td>Medium</td><td>Days 8–30</td></tr>
+    <tr><th scope="row">One paid independent project, with permission to share</th><td>Highest for Proof</td><td>Days 22–90</td></tr>
+    <tr><th scope="row">An event-services page with real examples</th><td>Medium</td><td>Days 46–90</td></tr>
+    </tbody></table></div>
+</div></section>
+
+</main>
+<div class="seal-band" aria-hidden="false">
+  <svg viewBox="0 0 400 400" role="img" aria-label="Atelier Launch Co. seal">
+    <circle class="ring" cx="200" cy="200" r="193"/><circle class="ring" cx="200" cy="200" r="185"/>
+    <defs><path id="sealT" d="M 52,200 A 148,148 0 0 1 348,200"/><path id="sealB" d="M 40,200 A 160,160 0 0 0 360,200"/></defs>
+    <text class="arc-text"><textPath href="#sealT" startOffset="50%" text-anchor="middle">ATELIER LAUNCH CO.</textPath></text>
+    <text class="arc-text"><textPath href="#sealB" startOffset="50%" text-anchor="middle">WEB &#183; SEO &#183; FORMATION</textPath></text>
+    <circle class="dot" cx="48" cy="200" r="2.1"/><circle class="dot" cx="352" cy="200" r="2.1"/>
+    <text class="mono" x="200" y="216" font-size="82" text-anchor="middle">Atelier</text>
+    <text class="small-label" x="200" y="256" font-size="13" letter-spacing="6" text-anchor="middle">LAUNCH CO.</text>
+  </svg>
+</div>
+<footer>
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="logo" href="index.html">Atelier Launch <span>Co.</span></a>
+      <p>Atelier Launch Co. writes, designs and builds websites for service businesses, and helps new ones open with the paperwork, brand and search setup done together. Based in San Diego, California. Working with clients across the United States by video.</p>
+    </div>
+    <div class="foot-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="website-design.html">Website design</a></li>
+        <li><a href="business-launch.html">Business launch</a></li>
+        <li><a href="local-seo.html">Local SEO</a></li>
+        <li><a href="local-seo.html#estimate">SEO estimate</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Studio</h4>
+      <ul>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="journal.html">Journal</a></li>
+        <li><a href="library.html">Library</a></li>
+        <li><a href="inquire.html">Inquire</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="mailto:atelierlaunchco@gmail.com">atelierlaunchco@gmail.com</a></li>
+        <li><a href="tel:+16192480786">(619) 248-0786</a></li>
+        <li><a href="index.html#newsletter">Free launch checklist</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-legal">
+    <span>&copy; 2026 Atelier Launch Co. &middot; All rights reserved</span>
+    <span><a href="privacy.html">Privacy</a></span>
+  </div>
+  <p class="foot-note">Atelier's founder, Yvanna Contreras, is also the founder and lead planner of Bella Mia Exclusive Events and a co-owner of Ethereal Luxury Restrooms, both shown in our work. Neither is an independent client.</p>
+  <p class="foot-note">Atelier Launch Co. is not a law firm and does not provide legal, tax or accounting advice. Formation services cover document preparation and filing at your direction. For advice on your situation, consult a licensed attorney or CPA.</p>
+</footer>
+<script src="js/site.js" defer></script>
+
+</body>
+</html>
