@@ -1,6 +1,6 @@
 # Atelier Launch Co. website: private preview and production build
 
-**Live site:** `atelierlaunchco.com` (Netlify, deployed from an account that is not connected here). **Nothing in this folder is published.** The live site, DNS, forms and payment links are untouched.
+**Live site:** `atelierlaunchco.com` (Netlify, deployed from an account that is not connected here). **Test deployment, 31 Dec 2026, on the Founder's instruction ("apply the changes and publish"):** the production build is live at `https://atelier-launch-co.netlify.app` on the connected Netlify team (project `atelier-launch-co`, id `e94de52e-a1a2-4e3d-baa9-0a40fc065d44`, deploy `6b35db886f7e02c4b518a3ca`). Netlify detected the three forms; a synthetic inquiry (`AL-TEST-SYNTHETIC-0001`) and a synthetic checklist sign-up each arrived once in Netlify Forms. **atelierlaunchco.com, its DNS, payment links and forms are unchanged**; moving the domain needs the account that holds the current site.
 
 | Folder | What it is |
 |---|---|
@@ -16,11 +16,11 @@
 | Fit | 12 | 17 | 17 |
 | Scope | 10 | 16 | 16 |
 | Proof | 3 | 7 | **9** |
-| Inquiry path | 5 | 15 | 15 |
+| Inquiry path | 5 | 15 | **17** |
 | Depth | 6 | 16 | **17** |
-| **Total** | 36 | 71 | **74** |
+| **Total** | 36 | 71 | **76** |
 
-Benchmark leaders in the brief: Coastform 91, Kruse 87. Target 96. The 26 missing points: 21 need evidence or decisions only the Founder can supply (approvals of limits and copy, a traced test inquiry on Netlify, attorney review of formation wording, dated "after" figures beside the recorded baselines), 5 need an independent client story. The rest of the breakdown, check by check, is in `preview/review.html`.
+Benchmark leaders in the brief: Coastform 91, Kruse 87. Target 96. The 24 missing points: 19 need evidence or decisions only the Founder can supply (approvals of limits and copy, a traced test inquiry on Netlify, attorney review of formation wording, dated "after" figures beside the recorded baselines), 5 need an independent client story. The rest of the breakdown, check by check, is in `preview/review.html`.
 
 ## Change log, 2026-12-31 (this session)
 
@@ -34,6 +34,7 @@ Benchmark leaders in the brief: Coastform 91, Kruse 87. Target 96. The 26 missin
 
 ## Still blocked, and why
 
-- **Inquiry delivery through Netlify** is unproven and remains the one release blocker. The connected Netlify team ("Yvanna Contreras's team") has no projects; the live site is deployed from another account. A test site can be created on the connected team only with the Founder's confirmation.
+- **Inquiry delivery** is proven as far as Netlify Forms on the test site. Not yet proven: the email notification to the Founder's inbox (set under Forms, Notifications in Netlify) and the same test on atelierlaunchco.com.
+- **The domain.** atelierlaunchco.com is served by a different Netlify account. To make the new site the live one: add the custom domain to `atelier-launch-co` and change the DNS record, or upload `site/` to the existing project from that account. Neither was done.
 - **Analytics on the new pages:** the live GA4 tag is carried into `site/`. Any Search Console verification tag in the live head should be checked after upload.
 - Nothing was published, no DNS changed, no inquiry sent, no payment made, no customer contacted.

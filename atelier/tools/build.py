@@ -41,7 +41,7 @@ for f in pages:
 urls = ['/', '/website-design', '/business-launch', '/local-seo', '/pricing', '/work', '/work/ethereal', '/work/bella-mia', '/about', '/journal', '/journal/five-pages-new-business-website', '/journal/local-seo-first-90-days', '/inquire', '/library', '/privacy']
 (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>https://atelierlaunchco.com{u}</loc><lastmod>2026-12-31</lastmod></url>\n' for u in urls) + '</urlset>\n')
 (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://atelierlaunchco.com/sitemap.xml\n')
-(OUT/'_redirects').write_text('# Old homepage anchors are forwarded in the browser by js/site.js (data-legacy on <html>).\n# Trailing-slash and .html variants of the new pages:\n/index.html / 301\n/*.html /:splat 301\n')
+(OUT/'_redirects').write_text('# Old homepage anchors are forwarded in the browser by js/site.js (data-legacy on <html>).\n/index.html / 301\n')
 (OUT/'netlify.toml').write_text('[build]\n  publish = "."\n\n[[headers]]\n  for = "/*"\n  [headers.values]\n    X-Frame-Options = "DENY"\n    X-Content-Type-Options = "nosniff"\n    Referrer-Policy = "strict-origin-when-cross-origin"\n')
 left = [str(f) for f in pages if re.search(r'preview-bar|class="rv|\.html"|claude:search', f.read_text(encoding='utf-8'))]
 print('built', len(pages), 'pages; leftovers:', left)
